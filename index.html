@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>|| Food Recipe Search Engine ||</title>
+    
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="recipe-finder-container">
+      <h1>Recipe  Search  Engine </h1>
+
+      <!-- Search Form -->
+      <form id="search-form" class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by name (eg. 'carrot')"
+          autocomplete="off"
+        />
+        <button type="submit" id="search-button">Search</button>
+      </form>
+
+      <!-- Random Button -->
+      <div class="random-button-container">
+        <button id="random-button" class="random-button">
+          Get Random Recipe
+        </button>
+      </div>
+
+      <!-- Message Area -->
+      <div class="message" id="message-area">
+        Search for a recipe or get a random one!
+      </div>
+
+      <!-- Results -->
+      <div class="results-grid" id="results-grid"></div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-container hidden" id="recipe-modal">
+      <div class="modal-content">
+        <button id="modal-close-btn" class="modal-close-btn">
+          &times;
+        </button>
+        <div id="recipe-details-content"></div>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+  </body>
+</html>
